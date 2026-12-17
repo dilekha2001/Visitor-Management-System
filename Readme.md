@@ -19,4 +19,5 @@ A PHP and MySQL portfolio demo for a fictional engineering company. Staff can re
 ## Portfolio media
 
 - [Dashboard screenshot](Docs/Avenford-dashboard.png)
-- [LinkedIn walkthrough](Docs/Avenford-LinkedIn-Walkthrough.mp4)
+
+
