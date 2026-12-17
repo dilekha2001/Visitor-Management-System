@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 158" role="img" aria-labelledby="avenford-title">
+    <title id="avenford-title">Avenford Engineering</title>
+    <g transform="translate(74 5)" fill="none" stroke="var(--avenford-logo-ink, #171717)" stroke-width="3.2"
+       stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" d="M7 57 11 17h9l3 40m0-22 14-11v10l14-10v10l14-10v23M5 57h29v15H5z"/>
+        <path pathLength="1" d="M17 10c1-5 6-7 11-6 4 1 6 0 8-2m-13 10c3 1 7 0 10-3M13 25h6m10 22h7m9 0h7"/>
+        <path pathLength="1" d="M45 49h10l1 5 4 2 5-2 6 7-3 4 1 4 5 2v9l-5 2-1 4 3 4-6 7-5-2-4 2-1 5H45l-1-5-4-2-5 2-6-7 3-4-1-4-5-2v-9l5-2 1-4-3-4 6-7 5 2 4-2Z"
+              transform="translate(12 10) scale(.82)" fill="var(--avenford-logo-surface, #ffffff)"/>
+        <circle pathLength="1" cx="53" cy="72" r="8" stroke="var(--avenford-logo-accent, #a47b00)"/>
+    </g>
+    <text x="110" y="126" fill="var(--avenford-logo-ink, #171717)" text-anchor="middle"
+          font-family="Georgia, serif" font-weight="700" font-size="44">Avenford</text>
+    <text x="110" y="146" fill="var(--avenford-logo-ink, #171717)" text-anchor="middle"
+          font-family="Arial, sans-serif" font-size="8.5" letter-spacing="3">ENGINEERING</text>
+</svg>
